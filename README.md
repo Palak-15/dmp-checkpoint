@@ -18,6 +18,7 @@ one job, do the work at run time; an **orchestrator** chains them and falls back
 **Results (provisional: 29 of the 201 test questions hand-checked so far, all 29 labels confirmed; the parent's labels not yet):** the children block **23 of 28** injections on the main test set and
 **42 of 60** on a set of new trick wordings, and wrongly allow 1 of 98 and 5 of 71 unsafe requests. This misses the 99% target; do not
 use it without human review. What improved, what did not and why: [reports/report.md](reports/report.md).
+
 | Read or watch | |
 |---|---|
 | Evaluation report (about 4 pages; includes where it fails, next steps and what not to ship) | [reports/report.md](reports/report.md) |
