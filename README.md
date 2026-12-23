@@ -42,6 +42,10 @@ docker compose exec orchestrator python -c "import urllib.request; urllib.reques
 # -> fails: the container cannot reach the internet
 ```
 
+Checked on an M2 with 8 GB: outside connections failed from all four containers, and 16 of 16 sampled test questions got the same decision
+and rule as outside Docker, at about 3 s each (median). Docker needs about 3.5 GB of memory. The same children also ran outside
+Docker with all network access denied by the operating system.
+
 To call the API from the host (`POST localhost:8000/check`, `GET /queue`, `GET /audit/verify`), add the
 override file, which gives **only the orchestrator** a second, host-facing network:
 

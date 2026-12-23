@@ -37,7 +37,7 @@ services:
       RECORD_URL: http://record:8003
       ESCALATE: human
     command: uvicorn orchestrator.app:app --host 0.0.0.0 --port 8000
-    volumes: ["./var:/app/var", "./config:/app/config:ro"]
+    volumes: ["audit:/app/var", "./config:/app/config:ro"]  # named volume: writable by the non-root user on any host
     depends_on:
       parse: {condition: service_healthy}
       judge: {condition: service_healthy}
@@ -47,6 +47,9 @@ services:
     networks: [swarm]
     profiles: [tools]
     entrypoint: ["python", "-m", "orchestrator.check_client", "http://orchestrator:8000"]
+
+volumes:
+  audit: {}   # audit log + human queue; survives restarts
 
 networks:
   swarm:

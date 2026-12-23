@@ -36,6 +36,11 @@ class RecordIn(BaseModel):
 
 
 def load_model(child: str):
+    import platform
+    if platform.system() == "Linux" and platform.machine() == "aarch64":
+        # oneDNN is much slower here for one-token-at-a-time generation (measured in Docker on an M2: 8-16 s against 2 s)
+        import torch
+        torch.backends.mkldnn.enabled = False
     if child == "parse":
         from children.parse.model import Parser
         return Parser()
