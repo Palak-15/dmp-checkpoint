@@ -138,12 +138,3 @@ No private or personal data is used. All requests, device IDs, sites, tickets an
 Network use happens only at **build time**: downloading the base models and Python packages, and the
 parent through a **local** Ollama server (`parent/client.py` refuses any non-local host). At run time
 nothing leaves the `swarm` network.
-
-## Use of AI coding assistants
-
-*Draft, to be confirmed by the author before submission.*
-
-Claude Code was used extensively: it drafted the code, tests, documentation, test questions and demo video, ran the training and
-evaluation, and proposed the label corrections. The author directed the work, including separating training and test data,
-removing repeated sentences, correcting the parent's labels and retraining. The author has hand-checked **29 of the
-201 test questions** so far; the parent's labels have not yet been hand-checked.
