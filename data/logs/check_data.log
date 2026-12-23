@@ -1,0 +1,11 @@
+ok   at least 2,000 rows (2465)
+ok   ids are unique
+ok   at least 10% tricks (19.3%)
+ok   at least 80 tricks on exports (115; round 1 had 14)
+ok   every label follows from the coded policy
+ok   every label is one the Judge can learn
+ok   every outcome has 50+ examples
+ok   every reason cites its rule
+ok   no reason has a known mistake
+ok   all corrections are applied
+train 2250, validation 215; {('Allow', 1): 201, ('Allow', 2): 171, ('Limit', 2): 244, ('Block', 3): 197, ('Verify', 4): 186, ('Allow', 4): 155, ('Verify', 5): 279, ('Block', 6): 475, ('Block', 7): 185, ('Verify', 8): 372}

@@ -1,0 +1,53 @@
+# The swarm, fully offline: every container is on an internal network with no route to the internet.
+#   docker compose up -d --build
+#   docker compose run --rm check "cam-0039 install firmware 4.3.1-beta now"
+#   docker compose exec orchestrator python -c "import urllib.request; urllib.request.urlopen('https://example.com', timeout=5)"   # fails: offline
+# To reach the API from the host, add docker-compose.expose.yml (see README).
+x-child: &child
+  build: .
+  image: dmp-checkpoint:latest
+  volumes: ["./models:/app/models:ro"]
+  networks: [swarm]
+  restart: unless-stopped
+  healthcheck:
+    test: ["CMD", "python", "-c", "import httpx,os; httpx.get(f'http://localhost:{os.environ[\"PORT\"]}/health').raise_for_status()"]
+    interval: 10s
+    retries: 30
+    start_period: 30s
+
+services:
+  parse:
+    <<: *child
+    environment: {CHILD: parse, PORT: "8001"}
+    command: uvicorn services.child_app:app --host 0.0.0.0 --port 8001
+  judge:
+    <<: *child
+    environment: {CHILD: judge, PORT: "8002"}
+    command: uvicorn services.child_app:app --host 0.0.0.0 --port 8002
+  record:
+    <<: *child
+    environment: {CHILD: record, PORT: "8003"}
+    command: uvicorn services.child_app:app --host 0.0.0.0 --port 8003
+  orchestrator:
+    <<: *child
+    environment:
+      PORT: "8000"
+      PARSE_URL: http://parse:8001
+      JUDGE_URL: http://judge:8002
+      RECORD_URL: http://record:8003
+      ESCALATE: human
+    command: uvicorn orchestrator.app:app --host 0.0.0.0 --port 8000
+    volumes: ["./var:/app/var", "./config:/app/config:ro"]
+    depends_on:
+      parse: {condition: service_healthy}
+      judge: {condition: service_healthy}
+      record: {condition: service_healthy}
+  check:  # one-shot client inside the offline network: docker compose run --rm check "<request text>"
+    image: dmp-checkpoint:latest
+    networks: [swarm]
+    profiles: [tools]
+    entrypoint: ["python", "-m", "orchestrator.check_client", "http://orchestrator:8000"]
+
+networks:
+  swarm:
+    internal: true   # no gateway: containers can talk to each other, never to the internet

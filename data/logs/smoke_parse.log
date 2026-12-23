@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 4885.21it/s]
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+train 32  val 4  optimizer steps 2  device mps
+{'epoch': 0, 'train_loss': 0.49343401193618774, 'val_loss': 0.6016504913568497, 'minutes': 0.3}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.70s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.70s/it]
+saved models/smoke_parse
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<05:50,  1.21s/it]Loading weights:  92%|█████████▏| 267/290 [00:01<00:00, 278.71it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 211.72it/s]
+intent=None confidence=0.0 latency_ms=1087.8 model='parse:smoke_parse'

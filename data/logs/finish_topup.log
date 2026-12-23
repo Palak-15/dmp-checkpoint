@@ -1,0 +1,9 @@
+labelled 2591 -> 2465 (126 repeats deleted)
+2465 rows, 52 decisions or rules changed -> data/logs/relabel_changes.jsonl; 463 reasons rewritten; 2 failed ['g00043', 'g00107']
+training: 2465 rows, 0 repeated sentences
+test: 201 rows, 0 repeated sentences
+test_candidates.jsonl: 121 items, 0 leaked, closest match 0.50
+fresh_candidates.jsonl: 80 items, 0 leaked, closest match 0.27
+adversarial.jsonl: 25 items, 0 leaked, closest match 0.50
+clean: no repeats, and no test question is in the training data
+DATA READY Wed Dec 23 01:39:43 IST 2026

@@ -1,0 +1,11 @@
+models/
+.venv/
+data/
+var/
+.git/
+reports/
+tests/
+parent/
+eval/
+tools/
+*.log

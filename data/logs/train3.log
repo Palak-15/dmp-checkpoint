@@ -1,0 +1,13 @@
+== smoke_parse: already done
+== train_parse: already done
+== parse_cache: already done
+== train_judge: already done
+== train_record: start Tue Dec 22 16:25:34 IST 2026
+== train_record: done Tue Dec 22 16:30:52 IST 2026
+256M	models/judge
+953M	models/parse
+ 34M	models/parse_adapter
+296M	models/record
+953M	models/smoke_parse
+ 34M	models/smoke_parse_adapter
+TRAINING DONE Tue Dec 22 16:30:53 IST 2026

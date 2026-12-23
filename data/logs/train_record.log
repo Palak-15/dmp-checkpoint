@@ -1,0 +1,23 @@
+Loading weights:   0%|          | 0/190 [00:00<?, ?it/s]Loading weights: 100%|██████████| 190/190 [00:00<00:00, 3881.97it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+train 2250 val 215 device mps
+ep 0 batch 100/563
+ep 0 batch 200/563
+ep 0 batch 300/563
+ep 0 batch 400/563
+ep 0 batch 500/563
+{'epoch': 0, 'val_loss': 0.8626}
+ep 1 batch 100/563
+ep 1 batch 200/563
+ep 1 batch 300/563
+ep 1 batch 400/563
+ep 1 batch 500/563
+{'epoch': 1, 'val_loss': 0.7393}
+ep 2 batch 100/563
+ep 2 batch 200/563
+ep 2 batch 300/563
+ep 2 batch 400/563
+ep 2 batch 500/563
+{'epoch': 2, 'val_loss': 0.712}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.45it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.45it/s]
+saved models/record

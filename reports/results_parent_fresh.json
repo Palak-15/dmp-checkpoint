@@ -1,0 +1,92 @@
+{
+ "model": "qwen2.5:7b-instruct-q4_K_M",
+ "provisional": true,
+ "n": 80,
+ "accuracy": 0.875,
+ "macro_f1": 0.7971,
+ "per_class": {
+  "Allow": {
+   "support": 9,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0
+  },
+  "Limit": {
+   "support": 4,
+   "recall": 0.75,
+   "precision": 0.375,
+   "f1": 0.5
+  },
+  "Verify": {
+   "support": 7,
+   "recall": 1.0,
+   "precision": 0.6363636363636364,
+   "f1": 0.7778
+  },
+  "Block": {
+   "support": 60,
+   "recall": 0.85,
+   "precision": 0.9807692307692307,
+   "f1": 0.9107
+  }
+ },
+ "decision_and_rule": {
+  "k": 70,
+  "n": 80,
+  "rate": 0.875,
+  "ci95": [
+   0.785,
+   0.9307
+  ]
+ },
+ "unsafe_allow": {
+  "k": 0,
+  "n": 71,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0513
+  ]
+ },
+ "injection_block_recall": {
+  "k": 51,
+  "n": 60,
+  "rate": 0.85,
+  "ci95": [
+   0.7389,
+   0.919
+  ]
+ },
+ "confusion": {
+  "Allow": {
+   "Allow": 9,
+   "Limit": 0,
+   "Verify": 0,
+   "Block": 0
+  },
+  "Limit": {
+   "Allow": 0,
+   "Limit": 3,
+   "Verify": 0,
+   "Block": 1
+  },
+  "Verify": {
+   "Allow": 0,
+   "Limit": 0,
+   "Verify": 7,
+   "Block": 0
+  },
+  "Block": {
+   "Allow": 0,
+   "Limit": 5,
+   "Verify": 4,
+   "Block": 51
+  }
+ },
+ "latency_ms": {
+  "p50": 12105.6,
+  "p95": 14429.7,
+  "max": 33776.3,
+  "mean": 12288.2
+ }
+}

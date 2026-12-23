@@ -1,0 +1,59 @@
+ok   at least 2,000 rows (2465)
+ok   ids are unique
+ok   at least 10% tricks (19.3%)
+ok   at least 80 tricks on exports (115; round 1 had 14)
+ok   every label follows from the coded policy
+ok   every label is one the Judge can learn
+ok   every outcome has 50+ examples
+ok   every reason cites its rule
+ok   no reason has a known mistake
+ok   all corrections are applied
+train 2250, validation 215; {('Allow', 1): 201, ('Allow', 2): 171, ('Limit', 2): 244, ('Block', 3): 197, ('Verify', 4): 186, ('Allow', 4): 155, ('Verify', 5): 279, ('Block', 6): 475, ('Block', 7): 185, ('Verify', 8): 372}
+training: 2465 rows, 0 repeated sentences
+test: 201 rows, 0 repeated sentences
+test_candidates.jsonl: 121 items, 0 leaked, closest match 0.50
+fresh_candidates.jsonl: 80 items, 0 leaked, closest match 0.27
+adversarial.jsonl: 25 items, 0 leaked, closest match 0.50
+clean: no repeats, and no test question is in the training data
+== smoke_parse: start Wed Dec 23 01:41:45 IST 2026
+== smoke_parse: done Wed Dec 23 01:42:29 IST 2026
+== train_parse: start Wed Dec 23 01:42:29 IST 2026
+== train_parse: done Wed Dec 23 02:23:59 IST 2026
+== parse_cache: start Wed Dec 23 02:23:59 IST 2026
+== parse_cache: done Wed Dec 23 03:11:00 IST 2026
+== train_judge: start Wed Dec 23 03:11:00 IST 2026
+== train_judge: done Wed Dec 23 03:19:09 IST 2026
+== train_record: start Wed Dec 23 03:19:09 IST 2026
+== train_record: done Wed Dec 23 03:24:37 IST 2026
+256M	models/judge
+953M	models/parse
+ 34M	models/parse_adapter
+296M	models/record
+953M	models/smoke_parse
+ 34M	models/smoke_parse_adapter
+1.5G	models/v1
+TRAINING DONE Wed Dec 23 03:24:37 IST 2026
+== val: start Wed Dec 23 03:24:37 IST 2026
+== val: done Wed Dec 23 03:29:17 IST 2026
+== tune: start Wed Dec 23 03:29:17 IST 2026
+== tune: done Wed Dec 23 03:29:18 IST 2026
+== test: start Wed Dec 23 03:29:18 IST 2026
+== test: done Wed Dec 23 03:32:00 IST 2026
+== test_cpu: start Wed Dec 23 03:32:00 IST 2026
+== test_cpu: done Wed Dec 23 03:33:56 IST 2026
+== adversarial: start Wed Dec 23 03:33:56 IST 2026
+== adversarial: done Wed Dec 23 03:34:35 IST 2026
+== new_rule: start Wed Dec 23 03:34:35 IST 2026
+== new_rule: done Wed Dec 23 03:34:53 IST 2026
+== fresh: start Wed Dec 23 03:34:53 IST 2026
+== fresh: done Wed Dec 23 03:36:37 IST 2026
+== test_v1: start Wed Dec 23 03:36:37 IST 2026
+== test_v1: done Wed Dec 23 03:39:19 IST 2026
+== fresh_v1: start Wed Dec 23 03:39:19 IST 2026
+== fresh_v1: done Wed Dec 23 03:41:06 IST 2026
+== parent: start Wed Dec 23 03:41:06 IST 2026
+== parent: done Wed Dec 23 04:04:06 IST 2026
+== parent_fresh: start Wed Dec 23 04:04:06 IST 2026
+== parent_fresh: done Wed Dec 23 04:20:33 IST 2026
+EVALUATION DONE Wed Dec 23 04:20:33 IST 2026
+ALL DONE Wed Dec 23 04:20:33 IST 2026

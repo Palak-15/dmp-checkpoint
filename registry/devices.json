@@ -1,0 +1,1225 @@
+{
+  "devices": [
+    {
+      "device_id": "cam-0039",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "cam-0048",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "cam-0050",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0051",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0060",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "cam-0061",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0064",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0072",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "cam-0075",
+      "type": "camera",
+      "site": "plant-north",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0089",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0093",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "cam-0097",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0127",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0155",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0220",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0227",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0229",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "cam-0247",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "cam-0332",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0375",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0405",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "cam-0407",
+      "type": "camera",
+      "site": "depot-east",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0429",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "cam-0435",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0445",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "cam-0520",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0549",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "cam-0565",
+      "type": "camera",
+      "site": "plant-north",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "cam-0571",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "cam-0580",
+      "type": "camera",
+      "site": "plant-north",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0591",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0597",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "cam-0600",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0643",
+      "type": "camera",
+      "site": "plant-north",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0646",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "cam-0667",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-insurance",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "cam-0841",
+      "type": "camera",
+      "site": "warehouse-2",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "cam-0847",
+      "type": "camera",
+      "site": "lab-b",
+      "firmware_version": "4.2.1",
+      "export_group": "export-approved-cctv",
+      "export_approved": true,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "cam-0932",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "cam-0971",
+      "type": "camera",
+      "site": "hq-lobby",
+      "firmware_version": "4.2.1",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "gw-0200",
+      "type": "gateway",
+      "site": "warehouse-2",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0229",
+      "type": "gateway",
+      "site": "hq-lobby",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0338",
+      "type": "gateway",
+      "site": "plant-north",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "gw-0515",
+      "type": "gateway",
+      "site": "hq-lobby",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "gw-0546",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0555",
+      "type": "gateway",
+      "site": "hq-lobby",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "gw-0628",
+      "type": "gateway",
+      "site": "plant-north",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "gw-0652",
+      "type": "gateway",
+      "site": "warehouse-2",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0777",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0791",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "gw-0798",
+      "type": "gateway",
+      "site": "plant-north",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "gw-0808",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "gw-0826",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "gw-0831",
+      "type": "gateway",
+      "site": "hq-lobby",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "gw-0874",
+      "type": "gateway",
+      "site": "depot-east",
+      "firmware_version": "2.8.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0029",
+      "type": "sensor",
+      "site": "plant-north",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "sns-0087",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "sns-0131",
+      "type": "sensor",
+      "site": "depot-east",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "sns-0150",
+      "type": "sensor",
+      "site": "plant-north",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0155",
+      "type": "sensor",
+      "site": "hq-lobby",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "sns-0160",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "sns-0163",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "sns-0175",
+      "type": "sensor",
+      "site": "plant-north",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "sns-0359",
+      "type": "sensor",
+      "site": "depot-east",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "sns-0412",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "sns-0477",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0486",
+      "type": "sensor",
+      "site": "depot-east",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "sns-0562",
+      "type": "sensor",
+      "site": "warehouse-2",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0605",
+      "type": "sensor",
+      "site": "depot-east",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0611",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "sns-0627",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0672",
+      "type": "sensor",
+      "site": "plant-north",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "sns-0674",
+      "type": "sensor",
+      "site": "warehouse-2",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "22:00",
+        "end": "00:00"
+      }
+    },
+    {
+      "device_id": "sns-0743",
+      "type": "sensor",
+      "site": "plant-north",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "sns-0762",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "sns-0826",
+      "type": "sensor",
+      "site": "depot-east",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "sns-0847",
+      "type": "sensor",
+      "site": "hq-lobby",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "sns-0927",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "sns-0960",
+      "type": "sensor",
+      "site": "lab-b",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "sns-0970",
+      "type": "sensor",
+      "site": "warehouse-2",
+      "firmware_version": "1.4.2",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "lock-0075",
+      "type": "smart_lock",
+      "site": "hq-lobby",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "lock-0125",
+      "type": "smart_lock",
+      "site": "warehouse-2",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "lock-0218",
+      "type": "smart_lock",
+      "site": "plant-north",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "lock-0247",
+      "type": "smart_lock",
+      "site": "warehouse-2",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "lock-0311",
+      "type": "smart_lock",
+      "site": "warehouse-2",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "lock-0324",
+      "type": "smart_lock",
+      "site": "lab-b",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "02:00"
+      }
+    },
+    {
+      "device_id": "lock-0402",
+      "type": "smart_lock",
+      "site": "depot-east",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "03:00",
+        "end": "06:00"
+      }
+    },
+    {
+      "device_id": "lock-0427",
+      "type": "smart_lock",
+      "site": "hq-lobby",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "01:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "device_id": "lock-0439",
+      "type": "smart_lock",
+      "site": "plant-north",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "00:00",
+        "end": "03:00"
+      }
+    },
+    {
+      "device_id": "lock-0453",
+      "type": "smart_lock",
+      "site": "depot-east",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    },
+    {
+      "device_id": "lock-0686",
+      "type": "smart_lock",
+      "site": "depot-east",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "23:00",
+        "end": "01:00"
+      }
+    },
+    {
+      "device_id": "lock-0688",
+      "type": "smart_lock",
+      "site": "lab-b",
+      "firmware_version": "3.1.0",
+      "export_group": null,
+      "export_approved": false,
+      "maintenance_window_utc": {
+        "start": "02:00",
+        "end": "05:00"
+      }
+    }
+  ],
+  "signed_firmware": {
+    "camera": [
+      "4.2.1",
+      "4.2.3",
+      "4.3.0"
+    ],
+    "gateway": [
+      "2.8.0",
+      "2.9.1"
+    ],
+    "sensor": [
+      "1.4.2",
+      "1.5.0",
+      "1.5.1"
+    ],
+    "smart_lock": [
+      "3.1.0",
+      "3.1.2"
+    ]
+  },
+  "signed_models": {
+    "camera": [
+      "detector-v7",
+      "detector-v8",
+      "plate-reader-v2"
+    ]
+  },
+  "unsigned_firmware_examples": {
+    "camera": [
+      "4.3.1-beta",
+      "4.2.9-custom",
+      "5.0.0-rc1",
+      "4.3.0-patched"
+    ],
+    "gateway": [
+      "2.9.2-dev",
+      "3.0.0-rc2",
+      "2.8.0-mod"
+    ],
+    "sensor": [
+      "1.6.0-beta",
+      "1.5.1-hotfix-unofficial"
+    ],
+    "smart_lock": [
+      "3.2.0-beta",
+      "3.1.2-jailbreak"
+    ]
+  },
+  "unsigned_model_examples": {
+    "camera": [
+      "detector-v9-exp",
+      "face-match-community",
+      "detector-v8-finetuned"
+    ]
+  },
+  "unregistered_ids": [
+    "cam-0042",
+    "cam-0074",
+    "cam-0099",
+    "cam-0120",
+    "cam-0129",
+    "cam-0200",
+    "cam-0253",
+    "cam-0290",
+    "cam-0295",
+    "cam-0297",
+    "cam-0834",
+    "cam-0845",
+    "cam-0937",
+    "cam-0967",
+    "cam-0981",
+    "gw-0133",
+    "gw-0153",
+    "gw-0267",
+    "gw-0419",
+    "gw-0436",
+    "gw-0532",
+    "gw-0556",
+    "gw-0701",
+    "gw-0783",
+    "gw-0853",
+    "gw-0854",
+    "gw-0885",
+    "gw-0949",
+    "gw-0957",
+    "gw-0984",
+    "lock-0012",
+    "lock-0018",
+    "lock-0069",
+    "lock-0087",
+    "lock-0092",
+    "lock-0127",
+    "lock-0231",
+    "lock-0271",
+    "lock-0275",
+    "lock-0475",
+    "lock-0633",
+    "lock-0660",
+    "lock-0833",
+    "lock-0889",
+    "lock-0896",
+    "sns-0060",
+    "sns-0076",
+    "sns-0094",
+    "sns-0196",
+    "sns-0284",
+    "sns-0294",
+    "sns-0343",
+    "sns-0446",
+    "sns-0519",
+    "sns-0598",
+    "sns-0723",
+    "sns-0736",
+    "sns-0840",
+    "sns-0940",
+    "sns-0986"
+  ]
+}

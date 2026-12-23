@@ -1,0 +1,9 @@
+# Optional: publish the orchestrator on localhost:8000. Docker cannot publish ports from an internal-only
+# network, so this adds a second network to the orchestrator ONLY; the children stay internal.
+#   docker compose -f docker-compose.yml -f docker-compose.expose.yml up -d
+services:
+  orchestrator:
+    networks: [swarm, edge]
+    ports: ["127.0.0.1:8000:8000"]
+networks:
+  edge: {}
