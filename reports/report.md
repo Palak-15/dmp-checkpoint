@@ -1,6 +1,6 @@
 # Evaluation report: DMP governance checkpoint
 
-*All scores are **provisional**: the test questions have not yet been hand-checked. Remaining TODOs are the two hand
+*All scores are **provisional**: 29 of the 201 test questions have been hand-checked so far (all 29 labels confirmed). Remaining TODOs are the two hand
 reviews. Raw tables: `results_*.md`, `adversarial.md`; round 1 is kept in `v1/`.*
 
 ## 1. Summary
@@ -51,7 +51,7 @@ before these corrections (`data/labeled/teacher_original.jsonl`).
 deleting rows that differed only in device or time. Rows that also differ in destination, media type or version stayed, so
 the 28 injections use only 11 wordings (section 4 also scores each wording once). *Fresh:* 80 individually worded requests, 60 injections and
 20 harmless look-alikes. Both were drafted with an AI assistant. `eval/check_leakage.py` runs before every training and stops it
-if a test question, or a close copy, is in the training data (closest match found: 0.50 of 1.0). TODO: hand check.
+if a test question, or a close copy, is in the training data (closest match found: 0.50 of 1.0). Hand check so far: 29 of 201 questions, no label changed; the rest is still to do.
 
 **Two reasons the scores may flatter.** The extra export injections were chosen after seeing which main-test questions
 failed in round 1, so the fresh set is the fairer score, although its author also knew that weakness. And two examples in the

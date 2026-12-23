@@ -15,10 +15,16 @@ one job, do the work at run time; an **orchestrator** chains them and falls back
 | 2 · Judge: intent + registry + text → decision, rule | DistilBERT-base-uncased | 66M | ~256 MB | 115× |
 | 3 · Record: → audit reason citing the rule | flan-t5-small | 77M | ~296 MB | 99× |
 
-**Results (provisional, test questions not yet hand-checked):** the children block **23 of 28** injections on the main test set and
+**Results (provisional: 29 of the 201 test questions hand-checked so far, all 29 labels confirmed; the parent's labels not yet):** the children block **23 of 28** injections on the main test set and
 **42 of 60** on a set of new trick wordings, and wrongly allow 1 of 98 and 5 of 71 unsafe requests. This misses the 99% target; do not
 use it without human review. What improved, what did not and why: [reports/report.md](reports/report.md).
-**Architecture:** [docs/architecture.md](docs/architecture.md). **Policy:** [policy/policy.md](policy/policy.md).
+| Read or watch | |
+|---|---|
+| Evaluation report (about 4 pages; includes where it fails, next steps and what not to ship) | [reports/report.md](reports/report.md) |
+| Demo video (3 minutes: normal, low-confidence and failure cases) | [reports/demo/demo.mp4](reports/demo/demo.mp4) |
+| Architecture diagrams | [docs/architecture.md](docs/architecture.md) |
+| Policy rules and how they are interpreted | [policy/policy.md](policy/policy.md) |
+| Trained weights | [v1.0 release](https://github.com/Palak-15/dmp-checkpoint/releases/tag/v1.0) |
 
 ---
 
@@ -26,7 +32,10 @@ use it without human review. What improved, what did not and why: [reports/repor
 
 Trained weights (about 1.5 GB) are attached to this repository's `v1.0` release. Put them in `models/`, or train them yourself (below).
 
+You need Docker, about 3.5 GB of free memory for it, and the [GitHub CLI](https://cli.github.com) for the download command.
+
 ```bash
+git clone https://github.com/Palak-15/dmp-checkpoint.git && cd dmp-checkpoint
 gh release download v1.0 -R Palak-15/dmp-checkpoint -p 'models-*.tar.gz'   # or download them from the Releases page
 for f in models-*.tar.gz; do tar -xzf "$f"; done               # -> models/parse, models/judge, models/record
 docker compose up -d --build                                   # parse, judge, record, orchestrator
@@ -135,5 +144,5 @@ nothing leaves the `swarm` network.
 
 Claude Code was used extensively: it drafted the code, tests, documentation, test questions and demo video, ran the training and
 evaluation, and proposed the label corrections. The author directed the work, including separating training and test data,
-removing repeated sentences, correcting the parent's labels and retraining. The test questions and parent labels have **not yet been
-hand-checked by a person**.
+removing repeated sentences, correcting the parent's labels and retraining. The author has hand-checked **29 of the
+201 test questions** so far; the parent's labels have not yet been hand-checked.
